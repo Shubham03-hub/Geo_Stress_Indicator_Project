@@ -131,3 +131,8 @@ Three tabs:
   benchmark (e.g., IMF or World Bank fragility indices) — useful for
   understanding the data's internal structure, not as a substitute for
   those institutions' published assessments.
+
+## Author
+Shubham Panchal
+Data Analytics | Data Science | AI and Machine Learning | Business Intelligence
+LinkedIn: https://linkedin.com/in/shubham-panchal-a100282a8
