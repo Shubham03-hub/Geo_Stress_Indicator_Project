@@ -1,0 +1,13 @@
+{
+  "n_rows": 12762,
+  "n_countries": 215,
+  "year_range": [
+    1960,
+    2025
+  ],
+  "avg_stress_score": 49.82,
+  "latest_year": 2025,
+  "most_stressed_country_latest": "Eswatini",
+  "least_stressed_region_latest": "East Asia & Pacific",
+  "most_stressed_region_latest": "Middle East, North Africa, Afghanistan & Pakistan"
+}

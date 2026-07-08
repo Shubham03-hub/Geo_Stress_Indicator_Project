@@ -1,0 +1,24 @@
+{
+  "results": {
+    "linear_regression": {
+      "MAE": 9.033,
+      "RMSE": 12.834,
+      "R2": 0.573,
+      "MAPE": 45.51
+    },
+    "random_forest": {
+      "MAE": 7.907,
+      "RMSE": 11.837,
+      "R2": 0.637,
+      "MAPE": 43.16
+    },
+    "gradient_boosting": {
+      "MAE": 9.601,
+      "RMSE": 12.829,
+      "R2": 0.573,
+      "MAPE": 41.1
+    }
+  },
+  "best_model": "random_forest",
+  "train_cutoff_year": 2020
+}
